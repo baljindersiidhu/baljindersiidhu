@@ -2,7 +2,7 @@
 
 I'm a third-year Computer Science student at Chandigarh University (class of 2028). I build backend systems in Java and Spring Boot, and production websites for small businesses in Canada.
 
-**[Portfolio](https://balli-portfolio.vercel.app)** &nbsp;·&nbsp; **[SmartSeat live demo](https://smartseat-app.onrender.com)** &nbsp;·&nbsp; **[panjabicoder@gmail.com](mailto:panjabicoder@gmail.com)**
+**[Portfolio](https://balli-portfolio.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/baljindersingh8881/)** &nbsp;·&nbsp; **[SmartSeat live demo](https://smartseat-app.onrender.com)** &nbsp;·&nbsp; **[panjabicoder@gmail.com](mailto:panjabicoder@gmail.com)**
 
 ## Featured project: SmartSeat
 
@@ -69,4 +69,4 @@ React site with a quote request form, a project gallery and click-to-call for em
 - **[LeetCode](https://leetcode.com/u/baljindersingh8881/):** 400+ problems solved (260 medium and hard), contest rating 1,637, top 21% worldwide
 - **NPTEL Elite certificate:** Introduction to Machine Learning (IIT Madras), top 1% of certified candidates
 
-Open to software engineering internships and freelance web projects. The best way to reach me is [email](mailto:panjabicoder@gmail.com).
+Open to software engineering internships and freelance web projects. Reach me by [email](mailto:panjabicoder@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/baljindersingh8881/).
